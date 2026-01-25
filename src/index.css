@@ -5,10 +5,14 @@ body{
     font-family: "Open Sans", sans-serif;
     overflow-x: hidden;
 }
+
 h1,h2,h3,h4,h5,h6,button{
     font-family: "Raleway", sans-serif;
 }
 
+a:hover{
+    color: rgb(255, 112, 4);
+}
 
 .container{
     display: flex;
@@ -400,9 +404,7 @@ nav{
     padding: 0 12px;
 }
 
-.rrr{
-    color: red;
-}
+
 .creator-name:hover{
     color: rgb(255, 112, 4);
 }

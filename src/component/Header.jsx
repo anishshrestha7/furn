@@ -34,12 +34,12 @@ function Header() {
   <nav className="bg1 padding">
     <div className="container">
       <ul className="flex1 gap1">
-        <li className="rrr"><Link to="/">Home</Link></li>
-        <li className="rrr"><Link to="/about">About</Link></li>
-        <li><a href>Home Furniture</a></li>
-        <li><a href>Office Furniture</a></li>
-        <li><a href>Hospital Furniture</a></li>
-        <li><a href>Contact</a></li>
+        <li className=""><Link to="/">Home</Link></li>
+        <li className=""><Link to="/about">About</Link></li>
+        <li className=''><Link to="/">Home Furniture</Link></li>
+        <li className=''><Link to="/">Office Furniture</Link></li>
+        <li className=''><Link to="/">Hospital Furniture</Link></li>
+        <li className=''><Link to="/">Contact</Link></li>
       </ul>
     </div>
   </nav>

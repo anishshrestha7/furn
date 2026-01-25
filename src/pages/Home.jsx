@@ -18,7 +18,7 @@ function Home() {
   {/* hero section close */}
   {/* category page */}
   <section>
-    <div className="product flex ">
+    <div className="product flex">
         {categoryList.map((a)=>(
       <div className="product-img relative border">
         <img className="top1 absolute" width="60px" src={a.image} alt />
