@@ -18,12 +18,12 @@ a:hover{
     display: flex;
     gap: 10px;
     justify-content: space-between; 
-    width: 1200px;
+    max-width: 75rem;
     margin: auto;
 }
 .container1{
     display: grid;
-    width: 1200px;
+    max-width: 75rem;
     margin: auto;
     grid-template-columns: repeat(4, 1fr);
     gap: 12px;
@@ -98,10 +98,13 @@ header ul{
     position: absolute;
 }
 .top{
-    top: 180px;
+    top: 30%;
+    left: 50%;
+    /* transform: translate(-50%, -50%); */
 }
 .left{
-    left: 36%;
+    left: 50%;
+    transform: translateX(-50%);
 }
 .ai{
     align-items: center;
@@ -115,6 +118,10 @@ header ul{
 }
 .hero{
     color: white;
+}
+.mobile{
+    font-size: large;
+    display: none;
 }
 nav a{
     color: white;
@@ -150,11 +157,13 @@ nav a{
     background-color: black;
 }
 .product{
+    display: flex;
+  flex-wrap: wrap;
     margin: 60px 0;
     justify-content: center;
-    gap: 40px;
-    
+    gap: 40px; 
 }
+
 .product-img{
     height: 140px;
     width: 140px;
@@ -201,12 +210,17 @@ nav a{
 .ml{
     margin-left: 20px;
 }
+.new-arrival{
+      display: flex;
+      flex-wrap: wrap;
+}
 
 .new-arrival img{
-    width: 250px;
+    width: 15.625rem;
 }
 .cc{
     overflow: hidden;
+   
 }
 .mumu a{
     overflow: hidden;
@@ -218,7 +232,7 @@ nav a{
     white-space: nowrap;
     text-overflow: ellipsis;
     display: block;
-    width: 220px;
+    width: 13.75rem;
     padding-top: 6px;
     padding-bottom: 6px;
     margin-left: 12px;
@@ -250,15 +264,19 @@ nav a{
     cursor: pointer;
     color: rgb(255, 112, 4);
 }
+.con2 img{
+    width: 100%;
+}
 
 .con2{
     display: grid;
     grid-template-columns: 1fr 1fr;
     margin: auto;
     align-items: center;
-    width: 1200px;
+    max-width: 75rem;
     gap: 10px;
     padding: 80px 0;
+    
 }
 .con2 img:hover{
     cursor: pointer;
@@ -281,7 +299,7 @@ nav a{
     padding: 60px 0;
 }
 .con3{
-    width: 1200px;
+    max-width: 75rem;
     display: grid;
     grid-template-columns: repeat(4,1fr);
     margin: auto;
@@ -339,7 +357,7 @@ form{
 .con5{
     display: flex;
     justify-content: space-between; 
-    width: 1200px;
+    max-width: 75rem;
     margin: auto;
     color: white;
     padding: 15px 0;
@@ -413,7 +431,7 @@ nav{
 }
 .vim{
     padding-bottom: 50px;
-    width: 1200px;
+    max-width: 1200px;
     margin: auto;
     font-size: 16px;
     font-weight: 400;
@@ -435,14 +453,14 @@ nav{
 }
 
 .container2{
-    width: auto;
+    max-width: auto;
     /* margin: auto; */
 }
 .twin{
     padding: 0 15px;
 }
 .con8{
-    width: 1200px;
+    max-width: 75rem;
     margin: auto;
 }
 .twin h3{

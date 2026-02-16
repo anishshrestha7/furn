@@ -18,6 +18,7 @@ function Header() {
   </header>
   <div className="nav">
     <div className="container padding1">
+      <div class="mobile">=</div>
       <ul>
         <li><img width="160px" src={logo} alt /></li>
       </ul>
